@@ -1,8 +1,10 @@
----
-description: A Redis ORM for reactive applications. Quacks just like Active Record. 🦆
----
-
 # All Futures
+
+A Redis ORM for reactive applications. Quacks just like Active Record. 🦆
+
+> [!WARNING]
+> This repository is a **temporary** fork of the original project, now discontinued. **It is for internal use only.**  
+> Aktio will not carry out any maintenance and reserves the right to remove this repository without notice.
 
 Rails developers can use the [all\_futures](https://github.com/leastbad/all\_futures) gem to persist data **across multiple requests**. It leverages Redis to provide an ephemeral model that you can use just like an Active Record model.
 
